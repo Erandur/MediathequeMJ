@@ -1,0 +1,79 @@
+# Filtres affichés dans le panneau de gauche de MediathequeMJ.
+#
+#   [Groupe]                       titre d'un groupe
+#   [Groupe | au choix]            cocher deux filtres du groupe montre les images de l'un OU de l'autre
+#   Filtre = étiquette, étiquette  le filtre trouve les images qui ont au moins une de ces étiquettes
+#   Filtre = sauf étiquette, …     le filtre trouve les images qui n'ont aucune de ces étiquettes
+#
+# Une étiquette peut servir dans plusieurs filtres. Accents obligatoires, majuscules sans importance.
+# Après une modification, enregistrez ce fichier puis cliquez sur « Actualiser » dans l'application.
+# Pour retrouver la liste d'origine, supprimez ce fichier : il sera recréé.
+
+[Univers | au choix]
+Fantastique = sauf science-fiction, imperium, espace, vaisseau, station spatiale, koronus, cité-ruche, warp
+Science-fiction = science-fiction, imperium, espace, vaisseau, station spatiale, koronus, cité-ruche, warp
+
+[Lieu]
+Arène = arène, gradins, gradin, tournoi, lice, duel
+Bas-fonds = bas-fonds, bidonville, baraque, taudis, cabane, repaire, pauvreté, clandestin, contrebande
+Bibliothèque et archives = bibliothèque, archives, livre, parchemin, scribe
+Campement = campement, camp, tente, abri, refuge, feu de camp, lit de camp
+Château et fortification = château, forteresse, rempart, muraille, palissade, herse, douves, pont-levis, barricade, avant-poste, caserne
+Crypte et tombeau = crypte, tombeau, cercueil, gisant, sarcophage, tumulus, tertre, cairn, momie, nécromancie
+Désert = désert, sable, dune, aride, sécheresse, canyon
+Égouts = égout, eau polluée
+Entrepôt et hangar = entrepôt, hangar, dépôt, réserve, cale, fret, garage
+Espace = espace, planète, étoile, station spatiale, orbite, nébuleuse, astéroïde, galaxie, combat spatial
+Fonderie et forge = fonderie, forge, fournaise, four, creuset, métal en fusion, métal fondu, coulée, lingot, enclume
+Gare et rails = gare, train, rail, wagon, wagonnet, locomotive, rail aérien
+Hall et cour = hall, halle, salle, salle ronde, rotonde, cour
+Laboratoire et soins = laboratoire, infirmerie, hôpital, clinique, médical, médecine, chirurgie, pharmacie, fiole
+Marché et boutique = marché, boutique, étal, échoppe, magasin, marchand, marchandise, foire, fleuriste, armurier, devanture
+Nature et végétation = nature, forêt, clairière, arbre, arbre mort, jungle, montagne, falaise, colline, plaine, prairie, lande, steppe, vallée, vallon, marécage, rivière, ruisseau, sentier, chemin, rocher, buisson, herbe, jardin, plante, végétation, racine, champignon, fougère, serre
+Palais et demeure = palais, manoir, noblesse, luxe, salle du trône, trône, salon, bal, quartier riche
+Port et bateaux = port, ponton, dock, jetée, navire, bateau, barque, barge, chaloupe, mer, océan
+Prison = prison, cellule, cachot, cage, torture, évasion
+Salle de contrôle = salle de contrôle, contrôle, commandement, console, pupitre, terminal, poste de contrôle, pilotage
+Souterrain = souterrain, sous-sol, cave, caverne, grotte, cavité, tunnel, mine, tanière
+Spatioport = spatioport, atterrissage, aéronef
+Taverne et auberge = taverne, auberge, bar, cantina, cantine, salle commune, club, distillerie, banquet, festin
+Temple et église = temple, église, chapelle, cathédrale, basilique, sanctuaire, autel, nef, parvis, chœur, cloître, prière
+Usine et atelier = usine, industrie, atelier, fabrique, production, raffinerie, établi
+Vaisseau = vaisseau, sas, écoutille, abordage, réacteur, équipage
+Village et campagne = village, hameau, maison, campagne, rural, ferme, potager, moulin, enclos, écurie, chaume, hutte, champ
+Ville = ville, cité, cité-ruche, quartier, quartier riche, rue, ruelle, avenue, place, esplanade, immeuble
+
+[Ambiance]
+Brume et fumée = brume, brume verte, fumée, fumée verte, vapeur, poussière
+Feu et chaleur = feu, flamme, incendie, brasier, brasero, fournaise, chaleur, braises, braise, lave, foyer, torchère, explosion
+Gothique = gothique, ogive, vitrail, rosace
+Guerre = guerre, bataille, combat, militaire, char, blindé, canon, mortier, tourelle, missile, obus, arsenal, sacs de sable, poste de tir, engin de siège
+Lumière bleue = lumière bleue, lumière turquoise, lampe bleue, écran bleu
+Lumière orange = lumière orange, lueur orange, lumière jaune, lumière dorée
+Lumière rouge = lumière rouge, lueur rouge, lampe rouge, projecteur rouge, écran rouge
+Lumière verte = lumière verte, lueur verte
+Neige et froid = neige, givre, froid, glace, hiver
+Obscurité = obscurité, pénombre, sombre, ombre
+Pluie et tempête = pluie, tempête, inondation, humide, sol mouillé, flaque, boue
+Rituel, magie et chaos = rituel, culte, magie, chaos, warp, corruption, pentagramme, cercle magique, rune, anomalie, sacrifice, démon, lueur violette, surnaturel, psyker
+Ruine et débris = ruine, vestige, gravats, débris, déchets, ferraille, décombres, abandon, effondrement, éboulis, épave, carcasse, brèche, passerelle brisée, passerelle effondrée
+Sang et horreur = sang, ossements, squelette, cadavre, massacre, horreur, monstre, créature, infestation, mutation, tentacule, organique, matière organique, nid, toile d'araignée
+Toxique = toxique, produit chimique, eau polluée, eau verte, liquide vert, liquide jaune, pollution, poison
+
+[Éléments de jeu]
+Barrières et grilles = grille, barrière, rambarde, balustrade, garde-corps, grillage, clôture, treillis, muret
+Caisses et tonneaux = caisse, tonneau, fût, conteneur, coffre, bonbonne, bombonne, caisson
+Couloir et passage = couloir, passage, allée, tunnel, conduit
+Eau et liquide = eau, eau sombre, eau verte, eau polluée, rivière, ruisseau, torrent, cascade, canal, bassin, fontaine, mer, mare, liquide, liquide vert, liquide jaune
+Escalier et rampe = escalier, marches, rampe, échelle, ascenseur, monte-charge
+Machines = machine, appareil, mécanisme, engrenage, roue dentée, turbine, moteur, générateur, grue, bras mécanique, convoyeur, robot, piston
+Mobilier = table, banc, bureau, étagère, lit, fauteuil, chaise, tabouret, comptoir, meuble, siège
+Passerelle et balcon = passerelle, balcon, galerie, mezzanine, échafaudage, passerelle brisée, passerelle effondrée
+Piliers et statues = pilier, colonne, statue, monument, obélisque, colonnade
+Plateforme et estrade = plateforme, estrade, quai, socle, terrasse
+Pont = pont, viaduc
+Porte = porte, porte ronde, porte blindée, porte rouge, porte grillagée, porte voûtée, portail, herse, trappe, sas
+Toits et tours = toit, tour, dôme
+Tuyaux et cuves = tuyau, conduit, cuve, réservoir, citerne, tube, vanne
+Véhicule = véhicule, char, blindé, engin, engin chenillé, convoi, chariot, charrette, train, locomotive
+Vide et fosse = vide, gouffre, fosse, puits, trou, ravin, précipice, crevasse, vertige, hauteur

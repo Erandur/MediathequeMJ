@@ -1,0 +1,16 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>net10.0</TargetFramework>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <!-- Liste de filtres d'origine, copiée à côté de la base au premier lancement. -->
+    <EmbeddedResource Include="Filters\filtres.txt" LogicalName="filtres.txt" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\MediathequeMJ.Domain\MediathequeMJ.Domain.csproj" />
+  </ItemGroup>
+
+</Project>

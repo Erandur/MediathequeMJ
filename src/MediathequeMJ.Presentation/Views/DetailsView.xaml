@@ -1,0 +1,51 @@
+<UserControl x:Class="MediathequeMJ.Presentation.Views.DetailsView"
+             xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+             xmlns:ui="http://schemas.lepo.co/wpfui/2022/xaml"
+             Background="Transparent">
+    <Grid>
+        <Border Style="{StaticResource Alert}" VerticalAlignment="Top" Panel.ZIndex="1"
+                Visibility="{Binding ErrorMessage, Converter={StaticResource StringEmptyToVis}}">
+            <TextBlock Text="{Binding ErrorMessage}" Style="{StaticResource BodyText}" />
+        </Border>
+        <DockPanel Visibility="{Binding Map, Converter={StaticResource NullToVis}}">
+            <Grid DockPanel.Dock="Top" Height="280" Background="{StaticResource CardBrush}">
+                <TextBlock Text="{Binding PreviewMessage}" Style="{StaticResource MutedText}" TextAlignment="Center"
+                           HorizontalAlignment="Center" VerticalAlignment="Center" Margin="12" />
+                <Image Source="{Binding Preview}" Stretch="Uniform" Cursor="Hand" ToolTip="Cliquer pour agrandir">
+                    <Image.InputBindings>
+                        <MouseBinding Gesture="LeftClick" Command="{Binding EnlargeCommand}" />
+                    </Image.InputBindings>
+                </Image>
+            </Grid>
+            <WrapPanel DockPanel.Dock="Top" Margin="0,10,0,4">
+                <ui:Button Content="Agrandir" Command="{Binding EnlargeCommand}" Margin="0,0,8,6" />
+                <ui:Button Content="{Binding EditLabel}" Command="{Binding EditSheetCommand}" Appearance="Primary" Margin="0,0,0,6" />
+            </WrapPanel>
+            <ScrollViewer VerticalScrollBarVisibility="Auto">
+                <StackPanel Margin="0,0,14,0">
+                    <TextBlock Text="{Binding Map.FileName}" Style="{StaticResource BodyText}" FontSize="17" FontWeight="SemiBold" />
+                    <TextBlock Text="{Binding Map.Folder}" Style="{StaticResource MutedText}" FontSize="11" Margin="0,2,0,10" />
+                    <Border Style="{StaticResource Alert}" Visibility="{Binding SheetMessage, Converter={StaticResource StringEmptyToVis}}">
+                        <TextBlock Text="{Binding SheetMessage}" Style="{StaticResource BodyText}" />
+                    </Border>
+                    <StackPanel DataContext="{Binding Sheet}" Visibility="{Binding Converter={StaticResource NullToVis}}">
+                        <TextBlock Text="{Binding Description}" Style="{StaticResource BodyText}" />
+                        <TextBlock Text="Type de lieu" Style="{StaticResource FieldLabel}" Visibility="{Binding PlaceType, Converter={StaticResource StringEmptyToVis}}" />
+                        <TextBlock Text="{Binding PlaceType}" Style="{StaticResource BodyText}" Visibility="{Binding PlaceType, Converter={StaticResource StringEmptyToVis}}" />
+                        <TextBlock Text="Environnement et moment" Style="{StaticResource FieldLabel}" />
+                        <TextBlock Style="{StaticResource BodyText}"><Run Text="{Binding Environment, Mode=OneWay}" /> · <Run Text="{Binding Moment, Mode=OneWay}" /></TextBlock>
+                        <TextBlock Text="Usages" Style="{StaticResource FieldLabel}" Visibility="{Binding Usages, Converter={StaticResource StringEmptyToVis}}" />
+                        <TextBlock Text="{Binding Usages}" Style="{StaticResource BodyText}" Visibility="{Binding Usages, Converter={StaticResource StringEmptyToVis}}" />
+                        <TextBlock Text="Atouts tactiques" Style="{StaticResource FieldLabel}" Visibility="{Binding TacticalAssets, Converter={StaticResource StringEmptyToVis}}" />
+                        <TextBlock Text="{Binding TacticalAssets}" Style="{StaticResource BodyText}" Visibility="{Binding TacticalAssets, Converter={StaticResource StringEmptyToVis}}" />
+                        <TextBlock Text="Étiquettes" Style="{StaticResource FieldLabel}" Visibility="{Binding Tags, Converter={StaticResource StringEmptyToVis}}" />
+                        <TextBlock Text="{Binding Tags}" Style="{StaticResource BodyText}" Visibility="{Binding Tags, Converter={StaticResource StringEmptyToVis}}" />
+                        <TextBlock Text="Incertitudes" Style="{StaticResource FieldLabel}" Visibility="{Binding Uncertainties, Converter={StaticResource StringEmptyToVis}}" />
+                        <TextBlock Text="{Binding Uncertainties}" Style="{StaticResource BodyText}" Visibility="{Binding Uncertainties, Converter={StaticResource StringEmptyToVis}}" />
+                    </StackPanel>
+                </StackPanel>
+            </ScrollViewer>
+        </DockPanel>
+    </Grid>
+</UserControl>

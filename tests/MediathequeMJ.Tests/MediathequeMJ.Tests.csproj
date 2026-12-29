@@ -1,0 +1,20 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <!-- Windows : les tests couvrent aussi l'éditeur de fiche, situé dans Presentation. -->
+    <TargetFramework>net10.0-windows</TargetFramework>
+    <OutputType>Exe</OutputType>
+    <UseWPF>true</UseWPF>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <PackageReference Include="xunit.v3" Version="4.0.4" />
+    <Using Include="Xunit" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\..\src\MediathequeMJ.Application\MediathequeMJ.Application.csproj" />
+    <ProjectReference Include="..\..\src\MediathequeMJ.Presentation\MediathequeMJ.Presentation.csproj" />
+  </ItemGroup>
+
+</Project>

@@ -1,0 +1,10 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/MediathequeMJ.Domain/MediathequeMJ.Domain.csproj" />
+    <Project Path="src/MediathequeMJ.Application/MediathequeMJ.Application.csproj" />
+    <Project Path="src/MediathequeMJ.Presentation/MediathequeMJ.Presentation.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/MediathequeMJ.Tests/MediathequeMJ.Tests.csproj" />
+  </Folder>
+</Solution>
